@@ -1,0 +1,22 @@
+<html>
+    <body>
+		<H1>Welcome, <%= user.name %></H1>
+		<hr/>
+		<p>You logged in through <b><%= user.type %></b>, user ID is <%= user.id %></p>
+        <H2>Book Details</H2><hr>
+        <p>Book Name: <%= bookshelfs.bookname %></i></p>
+        <p>Author: <%= bookshelfs.author %></p>
+
+        <% if (bookshelfs.photo) { %>
+            <img src="data:image/jpg;base64, <%= bookshelfs.photo %>"><br>
+        <% } %>
+
+        <% if (bookshelfs.userid) { %>
+            <p><small>Created by User ID: <%= bookshelfs.userid %></small></p>
+        <% } %>
+        <br>
+        <a href="/edit?_id=<%= bookshelfs._id %>">edit</a><br>
+        <a href="/delete?_id=<%= bookshelfs._id %>">delete</a><br>
+        <a href="/">home</a>
+    </body>
+</html>

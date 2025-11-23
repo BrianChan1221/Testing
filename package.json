@@ -1,0 +1,22 @@
+{
+    "name": "Library-APP",
+    "description": "Library Bookshelf",
+    "author": "Group 17",
+    "version": "0.0.1",
+    "dependencies": {
+        "ejs": "*",
+        "mongodb": "6.9.0",
+        "fs": "*",
+        "passport": "*",
+        "passport-facebook": "*",
+        "express": "*",
+        "express-session": "*",
+        "express-formidable":"*",
+        "nodemon": "*",
+		"body-parser": "*"
+    },
+    "engine": "node >= 16.0.0",
+    "scripts": {
+        "start": "nodemon server"
+    }
+}
